@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="100" y1="0" x2="1100" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#DFFF8F"/><stop offset="1" stop-color="#A8EE38"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#254400" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="1080" cy="90" r="260" stroke="#10150B" stroke-opacity="0.12" stroke-width="2"/>
+  <circle cx="1080" cy="90" r="200" stroke="#10150B" stroke-opacity="0.12" stroke-width="2"/>
+  <g filter="url(#shadow)">
+    <rect x="150" y="150" width="900" height="570" rx="42" fill="#11150E"/>
+    <rect x="190" y="195" width="820" height="480" rx="26" fill="#1B2117"/>
+  </g>
+  <text x="230" y="260" fill="#F2F7EC" font-family="Arial, sans-serif" font-size="24" font-weight="700">Votre rythme, cette semaine</text>
+  <text x="230" y="300" fill="#93A088" font-family="Arial, sans-serif" font-size="16">UNE LECTURE SIMPLE DE VOS HABITUDES</text>
+  <path d="M230 520C280 520 280 450 330 450C380 450 380 555 430 555C480 555 480 380 530 380C580 380 580 490 630 490C680 490 680 420 730 420C780 420 780 460 830 460C880 460 880 350 970 350" stroke="#C8FF5A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M230 520C280 520 280 450 330 450C380 450 380 555 430 555C480 555 480 380 530 380C580 380 580 490 630 490C680 490 680 420 730 420C780 420 780 460 830 460C880 460 880 350 970 350V610H230V520Z" fill="url(#chart)" fill-opacity="0.18"/>
+  <defs><linearGradient id="chart" x1="600" y1="350" x2="600" y2="610" gradientUnits="userSpaceOnUse"><stop stop-color="#C8FF5A"/><stop offset="1" stop-color="#C8FF5A" stop-opacity="0"/></linearGradient></defs>
+  <circle cx="970" cy="350" r="14" fill="#C8FF5A"/><circle cx="970" cy="350" r="26" stroke="#C8FF5A" stroke-opacity="0.35"/>
+  <text x="70" y="100" fill="#11150E" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="5">PRODUCT DESIGN · 2026</text>
+  <text x="150" y="820" fill="#11150E" font-family="Arial, sans-serif" font-size="112" font-weight="700" letter-spacing="-6">PULSE</text>
+  <text x="820" y="805" fill="#11150E" font-family="Arial, sans-serif" font-size="22">Find your own rhythm.</text>
+</svg>
